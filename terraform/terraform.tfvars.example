@@ -1,0 +1,6 @@
+location            = "westeurope"
+resource_group_name = "rg-remote-dev"
+aks_cluster_name    = "aks-remote-dev"
+acr_name            = "remotedevacr12345"
+node_vm_size        = "Standard_D4s_v5"
+node_count          = 2

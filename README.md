@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d525a104-c93e-40a8-a8c4-5a157e705409"
+       alt="Remote Dev Orchestrator Logo"
+       width="320" />
+</p>
+
 # Remote Dev Orchestrator (Azure AKS + Coder)
 
 This repository provisions a self-hosted remote development orchestration platform on Azure.
